@@ -1,0 +1,18 @@
+{
+  "name": "tarot",
+  "version": "0.1.0",
+  "description": "Codex에서 /타로 명령으로 오늘의 타로 카드를 뽑는 플러그인",
+  "author": {
+    "name": "day1"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "타로",
+    "shortDescription": "/타로로 오늘의 타로 카드를 뽑습니다.",
+    "longDescription": "Codex 대화 안에서 /타로, 타로, 오늘의 타로 요청을 받으면 메이저 아르카나 카드 한 장을 뽑고 짧은 해석을 제공합니다.",
+    "developerName": "day1",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "/타로"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "tarot-codex-plugin",
+  "interface": {
+    "displayName": "Tarot Codex Plugin"
+  },
+  "plugins": [
+    {
+      "name": "tarot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tarot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
